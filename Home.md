@@ -5,6 +5,6 @@ Thank you to [RLadies](https://github.com/rladies/starter-kit/wiki) and [PyLadie
 
 ## Step-by-step guide:
 1. Check out [current chapters](https://github.com/WiMLDS/starter-kit/wiki/Current-chapters) and their meetup pages
-2. Get in touch with other organizers to create a new chapter
+2. Get in touch with other organizers to [start a new chapter](https://github.com/WiMLDS/starter-kit/wiki/Start-a-new-chapter)
 3. Suggestions to organize events
 4. Make sure you read and comply with our code of conduct
