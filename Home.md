@@ -4,7 +4,7 @@ This wiki includes useful content for starting your own WiMLDS local chapter.
 Thank you to [RLadies](https://github.com/rladies/starter-kit/wiki) and [PyLadies](https://github.com/pyladies/pyladies-kit) for inspiring this repository.
 
 ## Step-by-step guide:
-1. Check out current chapters and their meetup pages
+1. Check out [current chapters](https://github.com/WiMLDS/starter-kit/wiki/Current-chapters) and their meetup pages
 2. Get in touch with other organizers to create a new chapter
 3. Suggestions to organize events
 4. Make sure you read and comply with our code of conduct
