@@ -1,3 +1,5 @@
+Organizers of WiMLDS chapters will be provided a personal wimlds.org email and a chapter email (e.g. bayarea@wimlds.org).  Send an email to erin@wimlds.org to get your email set up.
+
 You can access your personal email name@wimlds.org via webmail and/or an email clients. Below are some examples.  If you just need to change your password, you can do that [here](http://mailboxes.wimlds.org/).
 
 ### Webmail
