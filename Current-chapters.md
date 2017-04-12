@@ -10,7 +10,7 @@ Committee Members: Ty Shaikh
 ### California - Bay Area
 [Meetup page](http://www.meetup.com/Bay-Area-Women-in-Machine-Learning-and-Data-Science/)  
 WiMLDS website: [Bay Area](http://wimlds.org/chapters/about-bay-area/)  
-Organizers: Erin LeDell  
+Organizers: Erin LeDell, Alexandra Johnson  
 
 ### North Carolina - North Carolina
 [Meetup page](http://www.meetup.com/NC-Women-in-Machine-Learning-and-Data-Science)  
