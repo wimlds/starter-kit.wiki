@@ -30,7 +30,12 @@ Organizers: Diana Pfeil, Sara Bates
 ### Texas - Austin
 [Meetup page](https://www.meetup.com/Austin-Women-in-Machine-Learning-Data-Science/)  
 WiMLDS website: [Austin](http://wimlds.org/about-the-austin-team/)  
-Organizers: Jacqueline Floyd  
+Organizers: Jacqueline Floyd
+
+### Texas - Corpus Christi
+[Meetup page](https://www.meetup.com/Corpus-Christi-Women-in-Machine-Learning-and-Data-Science/)
+WiMLDS website: [Corpus Christi](http://wimlds.org/about-the-corpus-christi-team/)  
+Organizers: Maryam Rahnemoonfar
 
 ### Michigan - Metro Detroit
 [Meetup page](http://www.meetup.com/Metro-Detroit-Women-in-Machine-Learning-and-Data-Science/)  
@@ -39,5 +44,18 @@ Organizers: Margaret Pearce
 
 ## Kenya
 ### Nairobi
-[Meetup page](https://www.meetup.com/Nairobi-Women-in-Machine-Learning-Data-Science/)  
+[Meetup page](https://www.meetup.com/Nairobi-Women-in-Machine-Learning-Data-Science/) 
+WiMLDS website: [Nairobi](http://wimlds.org/nairobi-kenya-team/)   
 Organizers: Muthoni Wanyoike
+
+## Nigeria
+### Lagos
+[Meetup page](https://www.meetup.com/Lagos-Women-in-Machine-Learning-Data-Science/) 
+WiMLDS website: [Lagos](http://wimlds.org/about-the-lagos-team/)    
+Organizers: Rukayat Sadiq, Oluwatoyin Yetunde Sanni
+
+## Switzerland
+### Zurich
+[Meetup page](https://www.meetup.com/Zurich-Women-in-Machine-Learning-and-Data-Science/)
+WiMLDS website: [Zurich](http://wimlds.org/2229-2/)    
+Organizers: Anita Schmid
