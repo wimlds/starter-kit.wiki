@@ -1,8 +1,9 @@
-Steps:
-* Email info@wimlds.org
-* Create meetup page
-* Join wimlds slack groups
-* Add your contact information
-* Chapter page on website
-* Follow on social media 
-* Join other WiMLDS meetup groups
+If you're interested in (or curious about) starting a chapter in your city, please send an email to info@wimlds.org and we will fill you in on all the details.  An overview of the steps is below, though we will give you more detailed information when you get in touch.
+
+Steps:  
+* Ask for a meetup.com page and we will create a WiMLDS meetup group for your city (we pay your meetup fees)
+* Join WiMLDS Slack groups (general group and organizers' group)
+* Provide us with a headshot, bio and a photo of your city so we can make a new chapter page for our website
+* Create a local Twitter handle, e.g. [@WiMLDS_BayArea](https://twitter.com/wimlds_bayarea) (optional)
+* Follow [@wimlds](https://twitter.com/wimlds) on Twitter (optional)
+* Join other WiMLDS meetup groups to keep up to date on events (optional)
