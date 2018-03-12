@@ -3,6 +3,7 @@ If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org
 Steps:  
 * Ask for a meetup.com page and we will create a WiMLDS meetup group for your city (we pay your meetup fees)
 * Join WiMLDS Slack groups (general group and organizers' group)
+* Get a chapter email (e.g. yourcity@wimlds.org) and a personal wimlds.org email
 * Provide us with a headshot, bio and a photo of your city so we can make a new chapter page for our website
 * Create a local Twitter handle, e.g. [@WiMLDS_BayArea](https://twitter.com/wimlds_bayarea) (optional)
 * Follow [@wimlds](https://twitter.com/wimlds) on Twitter (optional)
