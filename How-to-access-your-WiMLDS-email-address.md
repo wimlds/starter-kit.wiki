@@ -1,6 +1,12 @@
 Organizers of WiMLDS chapters will be provided a personal wimlds.org email and a chapter email (e.g. bayarea@wimlds.org).  Send an email to erin@wimlds.org to get your email set up.
 
-You can access your personal email name@wimlds.org via webmail and/or an email clients. Below are some examples.  If you just need to change your password, you can do that [here](http://mailboxes.wimlds.org/).
+You can access your personal email name@wimlds.org via webmail or by using an email client on your phone or computer. Here is the [full documentation](https://help.dreamhost.com/hc/en-us/sections/203272208-Email-Clients) for how to use your wimlds.org email on various email clients, and below are some more detailed examples contributed by WiMLDS organizers.
+
+If you want to change your email password, you can do that [here](http://mailboxes.wimlds.org/).
+
+### Smartphone
+
+Here are instructions for adding an email account to an [iPhone](https://help.dreamhost.com/hc/en-us/articles/216385537-How-to-set-up-email-on-an-iPhone) and [Android](https://help.dreamhost.com/hc/en-us/articles/216662028-How-to-configure-email-on-an-Android-phone).
 
 ### Webmail
 
