@@ -1,4 +1,4 @@
-The current active chapters of WiMLDS are listed below. The chapters are grouped by country and the names of the organizers are listed as well.  This information is also available at [http://wimlds.org/chapters/](http://wimlds.org/chapters).
+Note: This is outdated and needs to be updated.  Current list of chapters can be found on our website: [http://wimlds.org/chapters](http://wimlds.org/chapters/)
 
 ## United States
 ### New York - NYC
