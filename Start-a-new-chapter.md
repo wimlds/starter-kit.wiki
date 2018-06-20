@@ -1,7 +1,7 @@
 If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org) chapter in your city, please send an email to info@wimlds.org and we will fill you in on all the details.  An overview of the steps is below, though we will give you more detailed information when you get in touch.
 
 Steps:  
-* Ask Erin (WiMLDS founder) for a meetup.com page and we will create a WiMLDS meetup group for your city (we pay your meetup fees)
+* Ask for a meetup.com page and we will create a WiMLDS meetup group for your city (we pay your meetup fees & Erin LeDell can set this up for you)
 * Join WiMLDS Slack groups (general group and organizers' group)
 * Get a chapter email (e.g. yourcity@wimlds.org) and a personal wimlds.org email
 * Provide us with a headshot, bio and a photo of your city so we can make a new chapter page for our website (e.g. [WiMLDS Nairobi page](http://wimlds.org/nairobi-kenya-team/))
