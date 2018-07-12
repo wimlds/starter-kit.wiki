@@ -21,7 +21,7 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
 
 1. Open Thunderbird Mail, then go to File -> New -> Existing Mail Account
 
-2. Enter your full name, email address and password as shown in the screenshot below ![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird1.png)
+2. Enter your full name, email address and password as shown in the screenshot below (replace rladies.org with wimlds.org) ![](https://github.com/rladies/starter-kit/blob/master/figures/thunderbird1.png)
 
 3. Click on Continue
 
