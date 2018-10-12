@@ -23,6 +23,7 @@ Harassment includes:
 * Deliberate "outing" of any aspect of a person's identity without their consent except as necessary to protect vulnerable people from intentional abuse.
 * Publication of non-harassing private communication.
 * Sustained disruption of talks or other events, and behavior that interferes with another's full participation will not be tolerated. 
+* Heckling the speaker.
 
 WiMLDS prioritizes marginalized people's safety over privileged people's comfort. The Founding Members will not act on complaints regarding:
 
