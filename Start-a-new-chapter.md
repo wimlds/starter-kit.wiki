@@ -1,6 +1,6 @@
 If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org) chapter in your city, these are the steps: 
 - send an email to info@wimlds.org
-- use subject "[WiMLDS] new chapter in City, State, Country";  Examples:   
+- **use subject** "[WiMLDS] new chapter in City, State, Country";  Examples:   
     - `[WiMLDS] new chapter in Houston, TX, USA` or 
     - `[WiMLDS] new chapter in Paris, France`
 - we will fill you in on all the details.  An overview of the steps is below, though we will give you more detailed information when you get in touch.
