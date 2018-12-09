@@ -1,4 +1,9 @@
-If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org) chapter in your city, please send an email to info@wimlds.org and we will fill you in on all the details.  An overview of the steps is below, though we will give you more detailed information when you get in touch.
+If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org) chapter in your city, these are the steps: 
+- send an email to info@wimlds.org
+- use subject "[WiMLDS] new chapter in City, State, Country (Ex: 
+    - `[WiMLDS] new chapter in Houston, TX, USA` or 
+    - `[WiMLDS] new chapter in Paris, France`
+- we will fill you in on all the details.  An overview of the steps is below, though we will give you more detailed information when you get in touch.
 
 Steps:  
 * Ask for a meetup.com page and we will create a WiMLDS meetup group for your city (we pay your meetup fees & Erin LeDell can set this up for you)
