@@ -5,7 +5,7 @@ If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org
 - **Use subject** `[WiMLDS new chapter] City, State, Country`;  Examples:   
     - `[WiMLDS new chapter] Houston, TX, USA`
     - `[WiMLDS new chapter] Paris, France`
-- Include a link to your LinkedIn profile (and any other social media you would like to share such as Twitter, Instagram)
+- Include a link to your **LinkedIn profile** (and any other social media you would like to share such as Twitter, Instagram)
 - We will fill you in on all the details.  An overview of the steps is below, though we will give you more detailed information when you get in touch.
 
 ## Steps   
