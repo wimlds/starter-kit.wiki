@@ -1,6 +1,6 @@
 Organizers of WiMLDS chapters will be provided a personal wimlds.org email and a chapter email (e.g. yourcity@wimlds.org).  Send an email to `erin _at_ wimlds.org` to get your email set up.
 
-You can access your personal email yourname@wimlds.org via webmail or by using an email client on your phone or computer. Here is the [full documentation](https://help.dreamhost.com/hc/en-us/sections/203272208-Email-Clients) for how to use your wimlds.org email on various email clients, and below are some more detailed examples contributed by WiMLDS organizers.  (The screenshots below were borrowed from rladies.org so any example should replace "rladies.org" with wimlds.org" though everything else is the same).
+You can access your WiMLDS email yourcity@wimlds.org via webmail or by using an email client on your phone or computer. Here is the [full documentation](https://help.dreamhost.com/hc/en-us/sections/203272208-Email-Clients) for how to use your wimlds.org email on various email clients, and below are some more detailed examples contributed by WiMLDS organizers.  (The screenshots below were borrowed from rladies.org so any example should replace "rladies.org" with wimlds.org" though everything else is the same).
 
 If you want to change your email password, you can do that [here](http://mailboxes.wimlds.org/).
 
