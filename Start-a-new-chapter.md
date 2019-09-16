@@ -15,7 +15,7 @@ If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org
 * Provide us with a headshot, bio and a photo of your city so we can make a new chapter page for our website (e.g. [WiMLDS Nairobi page](http://wimlds.org/nairobi-kenya-team/)).  Send this request on #new_chapters channel in the Organizer's Slack or in an email to info@wimlds.org
 
 
-## Steps (optional)
+### The following steps are optional, but encouraged
 * Create a local Twitter handle following the convention of `@WiMLDS_CityName`, e.g. [@WiMLDS_BayArea](https://twitter.com/wimlds_bayarea).  Please register the account using your chapter wimlds.org email.  Use the following [image](https://github.com/WiMLDS/starter-kit/blob/master/figures/wimlds_logo_for_twitter_400x400.jpg) for the logo and use a background image of you choosing (feel free to use the same city image that you send us for your chapter webpage on wimlds.org, or something else related to your city).  
 * Follow [@wimlds](https://twitter.com/wimlds) on Twitter  
 * Join other WiMLDS meetup groups to keep up to date on events.  SF Bay Area and NYC are the first two founded chapters, and are also the largest:  
