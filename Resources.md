@@ -1,4 +1,2 @@
-Under development:
-* Starter kit (this wiki)
-* Training material (tbd)
+* [WiMLDS Chapter list](http://wimlds.org/chapters/)
 * [Speaker directory](http://wimlworkshop.org/directory-of-women-in-machine-learning/) (not officially WiMLDS, but useful)
