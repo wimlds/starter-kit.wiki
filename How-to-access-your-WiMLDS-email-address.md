@@ -10,7 +10,9 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
 
 ### Webmail
 
-1. Go to [http://webmail.wimlds.org](http://webmail.wimlds.org)  
+Full instructions [here](https://help.dreamhost.com/hc/en-us/articles/216540008).
+
+1. Go to [http://webmail.dreamhost.com](http://webmail.dreamhost.com)  
 
 2. Enter your email address and password, as in the screenshot below ![](https://github.com/rladies/starter-kit/blob/master/figures/webmail.png)
 
@@ -34,7 +36,7 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
     - Authentication: Normal password
 
   - OUTGOING (SMTP)
-    - server host name: mail.wimlds.org
+    - server host name: smtp.wimlds.org
     - port: 587
 
   - USERNAME
