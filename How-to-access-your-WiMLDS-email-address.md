@@ -46,7 +46,7 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
 
 ### Gmail
 
-Use the instructions on Dreamhost [here](https://help.dreamhost.com/hc/en-us/articles/115000326592-Use-Gmail-to-send-from-your-DreamHost-email-address) because they have recently changed (screenshots below need to be updated).
+**Use the instructions on Dreamhost [here](https://help.dreamhost.com/hc/en-us/articles/115000326592-Use-Gmail-to-send-from-your-DreamHost-email-address) because they have recently changed (screenshots below need to be updated).**
 
 1. Go to your gmail account, then click on the Settings (cog) icon on the top-right corner ![](https://github.com/rladies/starter-kit/blob/master/figures/gmail1.png)
 
