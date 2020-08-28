@@ -12,7 +12,7 @@ Here are instructions for adding an email account to an [iPhone](https://help.dr
 
 Full instructions [here](https://help.dreamhost.com/hc/en-us/articles/216540008).
 
-1. Go to [http://webmail.dreamhost.com](http://webmail.dreamhost.com)  
+1. Go to [https://webmail.dreamhost.com](https://webmail.dreamhost.com/)
 
 2. Enter your email address and password, as in the screenshot below ![](https://github.com/rladies/starter-kit/blob/master/figures/webmail.png)
 
