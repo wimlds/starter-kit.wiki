@@ -1,6 +1,6 @@
 ## Getting Started
 If you're interested in (or curious about) starting a [WiMLDS](http://wimlds.org) chapter in your city, these are the steps: 
-- Read through the [starter-kit](https://github.com/WiMLDS/starter-kit)
+- Read through the [starter-kit](https://github.com/WiMLDS/starter-kit) to get an idea of what running a local chapter means.
 - Send an email to **info@wimlds.org**
 - **Use subject** `[WiMLDS new chapter] City, State, Country`;  Examples:   
     - `[WiMLDS new chapter] Houston, TX, USA`
